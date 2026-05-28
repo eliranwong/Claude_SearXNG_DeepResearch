@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "user-plugins",
+  "description": "Local user-created plugins for Claude Code",
+  "owner": {
+    "name": "local"
+  },
+  "plugins": [
+    {
+      "name": "searxng-research",
+      "description": "Privacy-focused web search and deep research using local SearXNG instance",
+      "author": {
+        "name": "Eliran Wong",
+        "email": "[EMAIL_ADDRESS]"
+      },
+      "category": "research",
+      "source": "./searxng-research"
+    }
+  ]
+}

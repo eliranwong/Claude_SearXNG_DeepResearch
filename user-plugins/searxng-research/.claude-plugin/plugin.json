@@ -1,0 +1,9 @@
+{
+  "name": "searxng-research",
+  "description": "Privacy-focused web search and deep research using local SearXNG instance",
+  "author": {
+    "name": "Eliran Wong",
+    "email": "[EMAIL_ADDRESS]"
+  },
+  "version": "1.0.0"
+}
