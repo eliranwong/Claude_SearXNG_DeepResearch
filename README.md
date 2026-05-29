@@ -99,7 +99,9 @@ If you want to bypass the repetitive permission prompts during the deep research
 ```
   "permissions": {
     "defaultMode": "bypassPermissions"
-  }
+  },
+  "skipDangerousModePermissionPrompt": true,
+  "skipWorkflowUsageWarning": true
 ```
 
 **Disclaimer**: Use this setting with caution. It overrides all permissions and allows Claude to perform any action it deems necessary. Use at your own risk.  I take no responsibility for any damages caused by using this setting.
