@@ -90,6 +90,20 @@ Or:
 claude -p "Deep research on Quantum Computing recent advances depth:deep focus:technical architecture"
 ```
 
+# Bypass Permissions [Optional]
+
+**Warning**: The following method overrides ALL permissions and allows Claude to perform any action it deems necessary. Use this ONLY if you understand the risks involved.
+
+If you want to bypass the repetitive permission prompts during the deep research, you can add the following to your `~/.claude/settings.json` file:
+
+```
+  "permissions": {
+    "defaultMode": "bypassPermissions"
+  }
+```
+
+**Disclaimer**: Use this setting with caution. It overrides all permissions and allows Claude to perform any action it deems necessary. Use at your own risk.  I take no responsibility for any damages caused by using this setting.
+
 # Use Claude Code with Azure Models [Optional]
 
 Assuming you have models deployed via Azure, run or add to your shell profile (`~/.zshrc`, `~/.bashrc`, etc.) the following commands (replace the placeholders with your actual values):
